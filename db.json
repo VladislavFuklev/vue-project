@@ -1,0 +1,242 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "email": "john@example.com",
+      "avatar": null
+    }
+  ],
+  "transactions": [
+    {
+      "id": 1,
+      "type": "income",
+      "amount": 5200,
+      "category": "salary",
+      "description": "Monthly Salary",
+      "date": "2026-03-01"
+    },
+    {
+      "id": 2,
+      "type": "expense",
+      "amount": 120,
+      "category": "food",
+      "description": "Grocery shopping",
+      "date": "2026-03-02"
+    },
+    {
+      "id": 3,
+      "type": "expense",
+      "amount": 60,
+      "category": "transport",
+      "description": "Gas station",
+      "date": "2026-03-03"
+    },
+    {
+      "id": 4,
+      "type": "expense",
+      "amount": 45,
+      "category": "entertainment",
+      "description": "Netflix + Spotify",
+      "date": "2026-03-03"
+    },
+    {
+      "id": 5,
+      "type": "income",
+      "amount": 800,
+      "category": "freelance",
+      "description": "Web design project",
+      "date": "2026-03-05"
+    },
+    {
+      "id": 6,
+      "type": "expense",
+      "amount": 200,
+      "category": "utilities",
+      "description": "Electricity bill",
+      "date": "2026-03-06"
+    },
+    {
+      "id": 7,
+      "type": "expense",
+      "amount": 85,
+      "category": "healthcare",
+      "description": "Pharmacy",
+      "date": "2026-03-07"
+    },
+    {
+      "id": 8,
+      "type": "expense",
+      "amount": 350,
+      "category": "shopping",
+      "description": "New headphones",
+      "date": "2026-03-08"
+    },
+    {
+      "id": 9,
+      "type": "income",
+      "amount": 150,
+      "category": "investments",
+      "description": "Dividend payout",
+      "date": "2026-03-10"
+    },
+    {
+      "id": 10,
+      "type": "expense",
+      "amount": 95,
+      "category": "food",
+      "description": "Restaurant dinner",
+      "date": "2026-03-10"
+    },
+    {
+      "id": 11,
+      "type": "expense",
+      "amount": 40,
+      "category": "transport",
+      "description": "Uber rides",
+      "date": "2026-03-11"
+    },
+    {
+      "id": 12,
+      "type": "expense",
+      "amount": 250,
+      "category": "education",
+      "description": "Online course",
+      "date": "2026-03-12"
+    },
+    {
+      "id": 13,
+      "type": "income",
+      "amount": 5200,
+      "category": "salary",
+      "description": "Monthly Salary",
+      "date": "2026-02-01"
+    },
+    {
+      "id": 14,
+      "type": "expense",
+      "amount": 130,
+      "category": "food",
+      "description": "Weekly groceries",
+      "date": "2026-02-03"
+    },
+    {
+      "id": 15,
+      "type": "expense",
+      "amount": 75,
+      "category": "transport",
+      "description": "Monthly metro pass",
+      "date": "2026-02-05"
+    },
+    {
+      "id": 16,
+      "type": "expense",
+      "amount": 180,
+      "category": "utilities",
+      "description": "Internet + Phone",
+      "date": "2026-02-07"
+    },
+    {
+      "id": 17,
+      "type": "income",
+      "amount": 1200,
+      "category": "freelance",
+      "description": "Logo design project",
+      "date": "2026-02-10"
+    },
+    {
+      "id": 18,
+      "type": "expense",
+      "amount": 500,
+      "category": "travel",
+      "description": "Weekend trip hotel",
+      "date": "2026-02-14"
+    },
+    {
+      "id": 19,
+      "type": "expense",
+      "amount": 60,
+      "category": "entertainment",
+      "description": "Cinema + snacks",
+      "date": "2026-02-15"
+    },
+    {
+      "id": 20,
+      "type": "expense",
+      "amount": 110,
+      "category": "food",
+      "description": "Dinner with friends",
+      "date": "2026-02-18"
+    },
+    {
+      "id": 21,
+      "type": "income",
+      "amount": 5200,
+      "category": "salary",
+      "description": "Monthly Salary",
+      "date": "2026-01-01"
+    },
+    {
+      "id": 22,
+      "type": "expense",
+      "amount": 140,
+      "category": "food",
+      "description": "Groceries",
+      "date": "2026-01-04"
+    },
+    {
+      "id": 23,
+      "type": "expense",
+      "amount": 300,
+      "category": "shopping",
+      "description": "Winter clothes",
+      "date": "2026-01-08"
+    },
+    {
+      "id": 24,
+      "type": "income",
+      "amount": 500,
+      "category": "investments",
+      "description": "Stock dividends",
+      "date": "2026-01-15"
+    },
+    {
+      "id": 25,
+      "type": "expense",
+      "amount": 90,
+      "category": "healthcare",
+      "description": "Doctor visit",
+      "date": "2026-01-20"
+    }
+  ],
+  "budgets": [
+    {
+      "id": 2,
+      "category": "transport",
+      "limit": 200,
+      "spent": 100,
+      "month": "2026-03"
+    },
+    {
+      "id": 3,
+      "category": "entertainment",
+      "limit": 150,
+      "spent": 45,
+      "month": "2026-03"
+    },
+    {
+      "id": 4,
+      "category": "shopping",
+      "limit": 400,
+      "spent": 350,
+      "month": "2026-03"
+    },
+    {
+      "id": 5,
+      "category": "utilities",
+      "limit": 300,
+      "spent": 200,
+      "month": "2026-03"
+    }
+  ]
+}
